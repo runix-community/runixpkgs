@@ -62,11 +62,11 @@
     "vw": {
       "flake": false,
       "locked": {
-        "lastModified": 1794853123,
-        "narHash": "sha256-quEX96N2vbS4SPAlpN7jiLZcp7pLADwsu/f1Wyvpbzc=",
+        "lastModified": 1796235543,
+        "narHash": "sha256-kiFeBW0Bsx8OuFFJqT2RZb5kVJTxRgsVo7NAiHmY+ww=",
         "owner": "binarylinuxx",
         "repo": "vw",
-        "rev": "0959b992c934d4837f5c61b0d415a4ec61b64da8",
+        "rev": "0c3d2616dbeb77444c0722da6da5aefca1d541d2",
         "type": "github"
       },
       "original": {

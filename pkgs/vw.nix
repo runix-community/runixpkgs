@@ -24,9 +24,6 @@ let
 in
 upstream.overrideAttrs (old: {
   pname = "vw" + lib.optionalString static "-static" + lib.optionalString withFacet "-facet";
-  # Bitmap images (window thumbnails) used an iterator that the fitted-bitmap
-  # cache's push_back invalidates. Drop once vw carries the fix.
-  patches = (old.patches or [ ]) ++ [ ./vw-fitted-bitmap-cache.patch ];
   cmakeFlags = old.cmakeFlags ++ [
     (lib.cmakeBool "VW_STATIC" static)
     (lib.cmakeBool "VW_BUILD_EXAMPLES" withExamples)
