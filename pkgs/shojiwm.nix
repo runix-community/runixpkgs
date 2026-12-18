@@ -22,6 +22,7 @@
   pipewire,
   libdrm,
   dbus,
+  libdisplay-info,
   libxcb,
   libxcb-cursor,
   xwayland,
@@ -46,7 +47,7 @@ let
   };
   libraries = [
     wayland libxkbcommon systemd libinput mesa libglvnd libgbm pixman
-    seatd pipewire libdrm
+    seatd pipewire libdrm libdisplay-info
     # For the xwayland-satellite crate built into shoji_wm.
     libxcb libxcb-cursor
   ];
