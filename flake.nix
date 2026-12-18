@@ -14,11 +14,11 @@
       flake = false;
     };
     shojiwm = {
-      url = "github:bea4dev/ShojiWM/3fef0c862caab18332947f5e4ede83ff446312a7";
+      url = "github:bea4dev/ShojiWM/a54072ada87e7c9cbcab3e09b6f5980c07c43022";
       flake = false;
     };
     driftwm = {
-      url = "github:malbiruk/driftwm/352333a8fa1b22171492d4b71a54102045c9a19d";
+      url = "github:malbiruk/driftwm/0dab95185f29957d110768ce621236cade4e5e27";
       flake = false;
     };
   };
