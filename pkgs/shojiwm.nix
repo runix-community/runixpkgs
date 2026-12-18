@@ -22,6 +22,8 @@
   pipewire,
   libdrm,
   dbus,
+  libxcb,
+  libxcb-cursor,
   xwayland,
   xwayland-satellite,
   xwaylandSupport ? true,
@@ -45,6 +47,8 @@ let
   libraries = [
     wayland libxkbcommon systemd libinput mesa libglvnd libgbm pixman
     seatd pipewire libdrm
+    # For the xwayland-satellite crate built into shoji_wm.
+    libxcb libxcb-cursor
   ];
   runtimePath = [ dbus ]
     ++ lib.optional xwaylandSupport xwayland
