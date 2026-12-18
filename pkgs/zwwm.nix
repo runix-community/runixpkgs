@@ -5,7 +5,6 @@
   clangStdenv,
   libinput,
   libudev-zero,
-  qt6,
   src,
 }:
 let
@@ -17,12 +16,12 @@ let
   upstream = callPackage "${src}/nix/package.nix" {
     self = src;
     stdenv = clangStdenv;
-    wrapQtAppsHook = qt6.wrapQtAppsHook;
     libinput = libinputWithoutSystemd;
   };
 in
 upstream.overrideAttrs (old: {
-  buildInputs = old.buildInputs ++ [ udev ];
+  # First, so pkg-config finds its libudev before systemdLibs' one.
+  buildInputs = [ udev ] ++ old.buildInputs;
   # libudev-zero needs libinput to have its own udev context: shared with
   # zwwm's DRM monitor, input devices are never seen. --replace-fail stops
   # the build if upstream rewrites this line, rather than losing input.
